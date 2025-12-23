@@ -1,0 +1,16 @@
+{
+  "users": {},
+  "groups": {},
+  "stats": {
+    "totalMessages": 43,
+    "totalCommands": 32,
+    "startTime": 1703340000000
+  },
+  "settings": {
+    "autoAI": false,
+    "welcomeMsg": true,
+    "antilink": false,
+    "autoBackup": true
+  },
+  "version": "2.0.0"
+}
